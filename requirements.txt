@@ -1,0 +1,9 @@
+streamlit>=1.22.0
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+python-pptx>=0.6.21
+plotly>=5.0.0
+ortools>=9.4.1874
+firebase-admin>=6.0.0
+joblib>=1.2.0
